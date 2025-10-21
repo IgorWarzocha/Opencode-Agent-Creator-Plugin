@@ -1,0 +1,19 @@
+{
+  "name": "opencode-agent-creator-plugin",
+  "version": "1.0.0",
+  "description": "Plugin for creating custom agents via LLM commands",
+  "type": "module",
+  "main": "index.ts",
+  "dependencies": {
+    "@opencode-ai/sdk": "^0.15.8",
+    "zod": "^4.1.8",
+    "gray-matter": "^4.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.9",
+    "typescript": "^5.8.2"
+  },
+  "keywords": ["opencode", "plugin", "agent", "ai"],
+  "author": "OpenCode Agent Creator",
+  "license": "MIT"
+}
